@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div  class="container">
+        <h2>SignUp</h2>
+<form id="signupform" novalidate>
+  <input type="text" id="name" placeholder="FullName" required>
+  <small id="nameerror"></small>
+  <input type="email" id="email" placeholder="Enter Email" required>
+  <small id="emailerror"></small>
+  <input type="text" id="phone" placeholder="Phone Number" required>
+  <small id="phoneerror"></small>
+  <input type="text" id="location" placeholder="City/Location" required>
+  <small id="locationerror"></small>
+
+  <input type="password" id="password" placeholder="password"  required novalidate>
+  <small id="passworderror"></small>
+  <input type="password" id="confirmpassword" placeholder="Confirm Password" required>
+  <small id="confirmerror"></small>
+   <div class="show-pass">
+    <input type="checkbox" id="showPass" onclick="togglePassword()">
+    <label for="showPass">Show Password</label>
+</div>
+  <button type="submit">SignUp</button>
+</form>
+<p> Already Have Account? </p><br>
+<a href="signin.html">Login</a>
+
+</div>
+
+
+<script src="./script.js"></script>
+
+</body>
+</html>

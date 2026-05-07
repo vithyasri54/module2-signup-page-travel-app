@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+ body{
+    font-family: Arial;
+    background-image: url(https://tse3.mm.bing.net/th/id/OIP.jOY9Q2Tjde4MWVp5L30WWgHaFE?rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-size: cover;
+    background-repeat: no-repeat;
+ }
+
+ .container{
+
+    width: 350px;
+    margin: 09% auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+
+ }
+ h2{
+    color: rgb(26, 198, 181);
+ }
+ input{
+    width: 90%;
+    margin: 10px 0;
+    padding: 10px;
+
+ }
+ 
+button {
+    padding: 10px;
+    width: 80%;
+    background: rgb(0, 157, 255);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.show-pass{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap:3px;
+    margin: 10px auto;
+    font-size: 14px;
+    color: #333;    
+}
+.show-pass input {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+input::-ms-reveal,
+input::-ms-clear {
+    display: none;
+}
+.show-pass label {
+    cursor: pointer;
+}
+
+
+small {
+    color: red;
+    display: block;
+    text-align: left;
+    margin-left: 10%;
+}
+p{
+    margin: 5px;
+    font-size: bold;
+    padding: 5px;
+ 
+}
+ a{
+    text-decoration: none;
+    padding: 10px;
+    background-color:rgb(85, 85, 239) ;
+    cursor: pointer;
+    color: white;
+    margin-bottom: 0;
+    border-radius: 3px;
+    margin: 8px;
+}
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+}
+
+
+
+
+
+ 

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignIn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Login</h2>
+   <form id="signinform">
+   <input type="email" id="login-email" placeholder="Enter Email" required>
+   <input type="password" id="login-password" placeholder="Enter valid Password" required>
+  
+  <div class="show-pass">
+    <input type="checkbox" id="showPass" onclick="toggleloginPassword()">
+    <label for="showPass">Show Password</label>
+</div>
+
+  <button type="submit">Login</button>
+
+
+
+   </form>
+   <p> Don't You Have Account? </p><br>
+   <a href="signup.html">SignUp</a>
+
+    </div>
+
+   <script src="script.js"></script> 
+</body>
+</html>
